@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информатика | Задания</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbarInner">
+            <div class="brand">
+                <div class="brandMark">IT</div>
+                <div class="brandText">
+                    <div class="brandTitle">Информатика</div>
+                    <div class="brandSub">для студентов</div>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="tasks.html" class="active">Задания</a>
+                <a href="help.html">Чат-помощник</a>
+                <a href="leisure.html">Досуг</a>
+                <a href="links.html">Ссылки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap main">
+        <section class="content-page">
+            <h1>Практические задания</h1>
+            <p class="lead">Выполните задания по темам курса. Выберите ответы и проверьте свои знания.</p>
+            
+            <!-- Блок 1: Базы данных -->
+            <div class="task-block" data-category="databases">
+                <div class="task-header">
+                    <div class="task-icon">🗄️</div>
+                    <div>
+                        <h2>Базы данных</h2>
+                        <p class="task-desc">Основы SQL, проектирование БД</p>
+                    </div>
+                    <div class="task-score">
+                        <span class="score-text">Результат:</span>
+                        <span class="score-value">0/4</span>
+                    </div>
+                </div>
+                
+                <div class="task-questions">
+                    <!-- Вопрос 1 -->
+                    <div class="question-item">
+                        <div class="question-text">1. Что означает аббревиатура SQL?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="db_q1" value="a">
+                                Structured Question Language
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="db_q1" value="b">
+                                Structured Query Language
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="db_q1" value="c">
+                                Simple Query Language
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_db_q1"></div>
+                    </div>
+                    
+                    <!-- Вопрос 2 -->
+                    <div class="question-item">
+                        <div class="question-text">2. Какая команда SQL используется для извлечения данных из таблицы?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="db_q2" value="a">
+                                GET
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="db_q2" value="b">
+                                SELECT
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="db_q2" value="c">
+                                EXTRACT
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_db_q2"></div>
+                    </div>
+                    
+                    <!-- Практическое задание -->
+                    <div class="practical-task">
+                        <div class="practical-header">
+                            <div class="practical-icon">💻</div>
+                            <h3>Практическое задание</h3>
+                        </div>
+                        <p class="practical-desc">Напишите SQL-запрос для создания таблицы "Студенты" с полями: id (число), name (текст), grade (число).</p>
+                        <textarea class="practical-answer" placeholder="Введите ваш SQL-запрос здесь..."></textarea>
+                        <button class="btn check-practical" data-task="db_practical">Проверить</button>
+                        <div class="feedback" id="feedback_db_practical"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Блок 2: Программное обеспечение -->
+            <div class="task-block" data-category="software">
+                <div class="task-header">
+                    <div class="task-icon">💿</div>
+                    <div>
+                        <h2>Программное обеспечение</h2>
+                        <p class="task-desc">Типы ПО, операционные системы</p>
+                    </div>
+                    <div class="task-score">
+                        <span class="score-text">Результат:</span>
+                        <span class="score-value">0/4</span>
+                    </div>
+                </div>
+                
+                <div class="task-questions">
+                    <!-- Вопрос 1 -->
+                    <div class="question-item">
+                        <div class="question-text">1. Какое программное обеспечение управляет аппаратными ресурсами компьютера?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="soft_q1" value="a">
+                                Прикладное ПО
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="soft_q1" value="b">
+                                Системное ПО
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="soft_q1" value="c">
+                                Инструментальное ПО
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_soft_q1"></div>
+                    </div>
+                    
+                    <!-- Вопрос 2 -->
+                    <div class="question-item">
+                        <div class="question-text">2. Что такое драйвер устройства?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="soft_q2" value="a">
+                                Программа для управления конкретным устройством
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="soft_q2" value="b">
+                                Антивирусная программа
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="soft_q2" value="c">
+                                Игра для тестирования оборудования
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_soft_q2"></div>
+                    </div>
+                    
+                    <!-- Практическое задание -->
+                    <div class="practical-task">
+                        <div class="practical-header">
+                            <div class="practical-icon">💻</div>
+                            <h3>Практическое задание</h3>
+                        </div>
+                        <p class="practical-desc">Перечислите 3 примера системного программного обеспечения.</p>
+                        <textarea class="practical-answer" placeholder="Например: 1. Операционная система..."></textarea>
+                        <button class="btn check-practical" data-task="soft_practical">Проверить</button>
+                        <div class="feedback" id="feedback_soft_practical"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Блок 3: Обработка текстовой информации -->
+            <div class="task-block" data-category="text">
+                <div class="task-header">
+                    <div class="task-icon">📝</div>
+                    <div>
+                        <h2>Обработка текстовой информации</h2>
+                        <p class="task-desc">Текстовые редакторы, форматирование</p>
+                    </div>
+                    <div class="task-score">
+                        <span class="score-text">Результат:</span>
+                        <span class="score-value">0/4</span>
+                    </div>
+                </div>
+                
+                <div class="task-questions">
+                    <!-- Вопрос 1 -->
+                    <div class="question-item">
+                        <div class="question-text">1. Как называется процесс выравнивания текста по обоим краям?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="text_q1" value="a">
+                                По левому краю
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="text_q1" value="b">
+                                По ширине
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="text_q1" value="c">
+                                По центру
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_text_q1"></div>
+                    </div>
+                    
+                    <!-- Вопрос 2 -->
+                    <div class="question-item">
+                        <div class="question-text">2. Какая комбинация клавиш используется для копирования текста?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="text_q2" value="a">
+                                Ctrl+X
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="text_q2" value="b">
+                                Ctrl+C
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="text_q2" value="c">
+                                Ctrl+V
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_text_q2"></div>
+                    </div>
+                    
+                    <!-- Практическое задание -->
+                    <div class="practical-task">
+                        <div class="practical-header">
+                            <div class="practical-icon">💻</div>
+                            <h3>Практическое задание</h3>
+                        </div>
+                        <p class="practical-desc">Опишите последовательность действий для создания нумерованного списка в текстовом редакторе.</p>
+                        <textarea class="practical-answer" placeholder="Шаг 1: ..."></textarea>
+                        <button class="btn check-practical" data-task="text_practical">Проверить</button>
+                        <div class="feedback" id="feedback_text_practical"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Блок 4: Электронные таблицы -->
+            <div class="task-block" data-category="spreadsheets">
+                <div class="task-header">
+                    <div class="task-icon">📊</div>
+                    <div>
+                        <h2>Электронные таблицы</h2>
+                        <p class="task-desc">Excel/Calc, формулы, диаграммы</p>
+                    </div>
+                    <div class="task-score">
+                        <span class="score-text">Результат:</span>
+                        <span class="score-value">0/4</span>
+                    </div>
+                </div>
+                
+                <div class="task-questions">
+                    <!-- Вопрос 1 -->
+                    <div class="question-item">
+                        <div class="question-text">1. Как обозначается абсолютная ссылка на ячейку в Excel?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="excel_q1" value="a">
+                                A1
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="excel_q1" value="b">
+                                $A$1
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="excel_q1" value="c">
+                                A$1
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_excel_q1"></div>
+                    </div>
+                    
+                    <!-- Вопрос 2 -->
+                    <div class="question-item">
+                        <div class="question-text">2. Какая функция используется для сложения чисел в Excel?</div>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="excel_q2" value="a">
+                                SUM
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="excel_q2" value="b">
+                                ADD
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="excel_q2" value="c">
+                                TOTAL
+                            </label>
+                        </div>
+                        <div class="feedback" id="feedback_excel_q2"></div>
+                    </div>
+                    
+                    <!-- Практическое задание -->
+                    <div class="practical-task">
+                        <div class="practical-header">
+                            <div class="practical-icon">💻</div>
+                            <h3>Практическое задание</h3>
+                        </div>
+                        <p class="practical-desc">Напишите формулу для расчета среднего значения чисел в ячейках от A1 до A10.</p>
+                        <textarea class="practical-answer" placeholder="Введите формулу..."></textarea>
+                        <button class="btn check-practical" data-task="excel_practical">Проверить</button>
+                        <div class="feedback" id="feedback_excel_practical"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="task-controls">
+                <button class="btn primary" id="checkAllBtn">Проверить все ответы</button>
+                <button class="btn ghost" id="resetBtn">Сбросить все ответы</button>
+                <div class="total-score">
+                    <strong>Итого:</strong> <span id="totalScore">0</span> из <span id="maxScore">16</span> баллов
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="theory.html" class="btn ghost">← Вернуться к теории</a>
+                <a href="help.html" class="btn">Нужна помощь? Чат-помощник →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        Создатель: Скобелина Ирина · 2025–2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

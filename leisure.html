@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информатика | Кроссворд</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbarInner">
+            <div class="brand">
+                <div class="brandMark">IT</div>
+                <div class="brandText">
+                    <div class="brandTitle">Информатика</div>
+                    <div class="brandSub">для студентов</div>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="tasks.html">Задания</a>
+                <a href="help.html">Чат-помощник</a>
+                <a href="leisure.html" class="active">Кроссворд</a>
+                <a href="links.html">Ссылки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap main">
+        <section class="content-page">
+            <h1>Кроссворд по информатике</h1>
+            <p class="lead">Разгадайте кроссворд, чтобы закрепить термины из курса. Все слова связаны с темами информатики.</p>
+            
+            <div class="crossword-container">
+                <div class="crossword-left">
+                    <div class="crossword-info">
+                        <div class="game-stats">
+                            <div class="stat-box">
+                                <div class="stat-icon">⏱️</div>
+                                <div>
+                                    <div class="stat-title">Время</div>
+                                    <div class="stat-value" id="timer">00:00</div>
+                                </div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon">✅</div>
+                                <div>
+                                    <div class="stat-title">Разгадано</div>
+                                    <div class="stat-value" id="solvedCount">0/10</div>
+                                </div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon">🏆</div>
+                                <div>
+                                    <div class="stat-title">Очки</div>
+                                    <div class="stat-value" id="score">0</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="game-controls">
+                            <button id="checkCrossword" class="btn">Проверить ответы</button>
+                            <button id="hintBtn" class="btn ghost">Подсказка</button>
+                            <button id="resetCrossword" class="btn ghost">Начать заново</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Кроссворд 10x10 -->
+                    <div class="crossword-grid" id="crosswordGrid">
+                        <!-- Сетка будет генерироваться JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="crossword-right">
+                    <div class="clues-container">
+                        <h3>Вопросы по горизонтали:</h3>
+                        <div class="clues-list">
+                            <div class="clue-item" data-word="sql">
+                                <span class="clue-number">1.</span>
+                                <span class="clue-text">Язык запросов к базам данных</span>
+                            </div>
+                            <div class="clue-item" data-word="excel">
+                                <span class="clue-number">3.</span>
+                                <span class="clue-text">Программа для работы с электронными таблицами</span>
+                            </div>
+                            <div class="clue-item" data-word="word">
+                                <span class="clue-number">5.</span>
+                                <span class="clue-text">Текстовый процессор от Microsoft</span>
+                            </div>
+                            <div class="clue-item" data-word="linux">
+                                <span class="clue-number">7.</span>
+                                <span class="clue-text">Популярная операционная система с открытым кодом</span>
+                            </div>
+                            <div class="clue-item" data-word="driver">
+                                <span class="clue-number">9.</span>
+                                <span class="clue-text">Программа для управления устройством</span>
+                            </div>
+                        </div>
+                        
+                        <h3>Вопросы по вертикали:</h3>
+                        <div class="clues-list">
+                            <div class="clue-item" data-word="database">
+                                <span class="clue-number">2.</span>
+                                <span class="clue-text">Структурированный набор данных</span>
+                            </div>
+                            <div class="clue-item" data-word="select">
+                                <span class="clue-number">4.</span>
+                                <span class="clue-text">Команда SQL для выборки данных</span>
+                            </div>
+                            <div class="clue-item" data-word="format">
+                                <span class="clue-number">6.</span>
+                                <span class="clue-text">Изменение внешнего вида текста или документа</span>
+                            </div>
+                            <div class="clue-item" data-word="sum">
+                                <span class="clue-number">8.</span>
+                                <span class="clue-text">Функция Excel для сложения чисел</span>
+                            </div>
+                            <div class="clue-item" data-word="mouse">
+                                <span class="clue-number">10.</span>
+                                <span class="clue-text">Устройство ввода для управления курсором</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hint-box">
+                        <h3>Подсказки</h3>
+                        <div class="hint-content" id="currentHint">
+                            Выберите слово в кроссворде или вопрос в списке, чтобы увидеть подсказку.
+                        </div>
+                        <div class="hint-progress">
+                            <div class="hint-bar">
+                                <div class="hint-fill" id="hintProgress" style="width: 0%"></div>
+                            </div>
+                            <span>Подсказки использованы: <span id="hintsUsed">0</span>/3</span>
+                        </div>
+                    </div>
+                    
+                    <div class="completion-message" id="completionMessage" style="display: none;">
+                        <div class="success-icon">🎉</div>
+                        <h3>Поздравляем!</h3>
+                        <p>Вы успешно разгадали кроссворд!</p>
+                        <div class="final-stats">
+                            <p>Время: <strong id="finalTime">00:00</strong></p>
+                            <p>Очки: <strong id="finalScore">0</strong></p>
+                            <p>Точность: <strong id="finalAccuracy">100%</strong></p>
+                        </div>
+                        <button id="shareResult" class="btn small">Поделиться результатом</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="help.html" class="btn ghost">← Чат-помощник</a>
+                <a href="index.html" class="btn">На главную</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        Создатель: Скобелиной Ирины · 2025–2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информатика | Теория</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbarInner">
+            <div class="brand">
+                <div class="brandMark">IT</div>
+                <div class="brandText">
+                    <div class="brandTitle">Информатика</div>
+                    <div class="brandSub">для студентов</div>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="theory.html" class="active">Теория</a>
+                <a href="tasks.html">Задания</a>
+                <a href="help.html">Чат-помощник</a>
+                <a href="leisure.html">Досуг</a>
+                <a href="links.html">Ссылки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap main">
+        <section class="content-page">
+            <h1>Теоретические материалы</h1>
+            <p class="lead">Изучите теоретические основы по четырем ключевым темам курса информатики.</p>
+            
+            <div class="theory-grid">
+                <!-- Тема 1: Базы данных -->
+                <div class="theory-card" data-theme="databases">
+                    <div class="theory-header">
+                        <div class="theory-icon">🗄️</div>
+                        <h2>Базы данных</h2>
+                        <button class="theory-toggle">Развернуть</button>
+                    </div>
+                    <div class="theory-content">
+                        <h3>Основные понятия</h3>
+                        <p><strong>База данных (БД)</strong> — организованная совокупность структурированных данных, хранящихся в компьютере.</p>
+                        
+                        <h3>Системы управления базами данных (СУБД)</h3>
+                        <p>Программное обеспечение для создания, ведения и использования баз данных. Примеры: MySQL, PostgreSQL, SQLite.</p>
+                        
+                        <h3>Реляционная модель данных</h3>
+                        <ul>
+                            <li><strong>Таблица (отношение)</strong> — основной элемент хранения данных</li>
+                            <li><strong>Строка (кортеж)</strong> — запись в таблице</li>
+                            <li><strong>Столбец (атрибут)</strong> — поле данных определённого типа</li>
+                            <li><strong>Первичный ключ</strong> — уникальный идентификатор записи</li>
+                        </ul>
+                        
+                        <h3>Основные SQL-команды</h3>
+                        <div class="code-block">
+                            <code>SELECT * FROM студенты;</code>
+                            <span class="code-comment">— выбрать все записи из таблицы "студенты"</span>
+                        </div>
+                        <div class="code-block">
+                            <code>INSERT INTO студенты (имя, оценка) VALUES ('Иван', 5);</code>
+                            <span class="code-comment">— добавить новую запись</span>
+                        </div>
+                        <div class="code-block">
+                            <code>UPDATE студенты SET оценка = 4 WHERE имя = 'Иван';</code>
+                            <span class="code-comment">— обновить запись</span>
+                        </div>
+                        <div class="code-block">
+                            <code>DELETE FROM студенты WHERE оценка < 3;</code>
+                            <span class="code-comment">— удалить записи</span>
+                        </div>
+                        
+                        <div class="theory-links">
+                            <a href="tasks.html#databases" class="btn small">Перейти к заданиям →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Тема 2: Программное обеспечение -->
+                <div class="theory-card" data-theme="software">
+                    <div class="theory-header">
+                        <div class="theory-icon">💿</div>
+                        <h2>Программное обеспечение</h2>
+                        <button class="theory-toggle">Развернуть</button>
+                    </div>
+                    <div class="theory-content">
+                        <h3>Классификация ПО</h3>
+                        
+                        <h4>1. Системное ПО</h4>
+                        <p>Обеспечивает работу аппаратных средств и базовые функции компьютера:</p>
+                        <ul>
+                            <li><strong>Операционные системы</strong> (Windows, Linux, macOS)</li>
+                            <li><strong>Драйверы устройств</strong></li>
+                            <li><strong>Утилиты</strong> (архиваторы, антивирусы)</li>
+                        </ul>
+                        
+                        <h4>2. Прикладное ПО</h4>
+                        <p>Предназначено для решения конкретных пользовательских задач:</p>
+                        <ul>
+                            <li>Офисные пакеты (Microsoft Office, LibreOffice)</li>
+                            <li>Графические редакторы</li>
+                            <li>Браузеры</li>
+                            <li>Медиаплееры</li>
+                        </ul>
+                        
+                        <h4>3. Инструментальное ПО</h4>
+                        <p>Средства для разработки программного обеспечения:</p>
+                        <ul>
+                            <li>Компиляторы и интерпретаторы</li>
+                            <li>Интегрированные среды разработки (IDE)</li>
+                            <li>Системы управления версиями (Git)</li>
+                        </ul>
+                        
+                        <h3>Типы лицензий</h3>
+                        <ul>
+                            <li><strong>Проприетарное</strong> — платное, с закрытым исходным кодом</li>
+                            <li><strong>Свободное (Open Source)</strong> — бесплатное, с открытым кодом</li>
+                            <li><strong>Условно-бесплатное (Shareware)</strong> — пробный период</li>
+                            <li><strong>Бесплатное (Freeware)</strong> — полностью бесплатное</li>
+                        </ul>
+                        
+                        <div class="theory-links">
+                            <a href="tasks.html#software" class="btn small">Перейти к заданиям →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Тема 3: Обработка текстовой информации -->
+                <div class="theory-card" data-theme="text">
+                    <div class="theory-header">
+                        <div class="theory-icon">📝</div>
+                        <h2>Обработка текстовой информации</h2>
+                        <button class="theory-toggle">Развернуть</button>
+                    </div>
+                    <div class="theory-content">
+                        <h3>Текстовые редакторы и процессоры</h3>
+                        <p><strong>Текстовый редактор</strong> — программа для создания и редактирования текстовых файлов (Блокнот, Notepad++)</p>
+                        <p><strong>Текстовый процессор</strong> — продвинутый редактор с функциями форматирования (Word, LibreOffice Writer)</p>
+                        
+                        <h3>Основные возможности текстовых процессоров</h3>
+                        
+                        <h4>Форматирование символов:</h4>
+                        <ul>
+                            <li>Шрифт, размер, начертание (жирный, курсив)</li>
+                            <li>Цвет текста и фона</li>
+                            <li>Подчёркивание, зачёркивание</li>
+                        </ul>
+                        
+                        <h4>Форматирование абзацев:</h4>
+                        <ul>
+                            <li>Выравнивание (влево, по центру, вправо, по ширине)</li>
+                            <li>Межстрочный интервал</li>
+                            <li>Отступы и интервалы</li>
+                            <li>Маркеры и нумерация</li>
+                        </ul>
+                        
+                        <h4>Работа с документами:</h4>
+                        <ul>
+                            <li>Создание оглавления</li>
+                            <li>Колонтитулы (верхний и нижний колонтитулы)</li>
+                            <li>Проверка орфографии и грамматики</li>
+                            <li>Печать документа</li>
+                        </ul>
+                        
+                        <h3>Горячие клавиши (Windows)</h3>
+                        <div class="shortcuts">
+                            <div class="shortcut-item">
+                                <kbd>Ctrl</kbd> + <kbd>C</kbd>
+                                <span>Копировать</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl</kbd> + <kbd>V</kbd>
+                                <span>Вставить</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl</kbd> + <kbd>X</kbd>
+                                <span>Вырезать</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl</kbd> + <kbd>Z</kbd>
+                                <span>Отменить</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl</kbd> + <kbd>F</kbd>
+                                <span>Найти</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl</kbd> + <kbd>S</kbd>
+                                <span>Сохранить</span>
+                            </div>
+                        </div>
+                        
+                        <div class="theory-links">
+                            <a href="tasks.html#text" class="btn small">Перейти к заданиям →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Тема 4: Электронные таблицы -->
+                <div class="theory-card" data-theme="spreadsheets">
+                    <div class="theory-header">
+                        <div class="theory-icon">📊</div>
+                        <h2>Электронные таблицы</h2>
+                        <button class="theory-toggle">Развернуть</button>
+                    </div>
+                    <div class="theory-content">
+                        <h3>Основные понятия</h3>
+                        <ul>
+                            <li><strong>Рабочая книга</strong> — файл электронной таблицы (.xlsx, .ods)</li>
+                            <li><strong>Лист</strong> — страница в книге</li>
+                            <li><strong>Ячейка</strong> — минимальный элемент таблицы (A1, B2)</li>
+                            <li><strong>Диапазон</strong> — группа ячеек (A1:B10)</li>
+                        </ul>
+                        
+                        <h3>Типы данных</h3>
+                        <ul>
+                            <li><strong>Числовые</strong> — числа, проценты, денежные единицы</li>
+                            <li><strong>Текстовые</strong> — любой текст</li>
+                            <li><strong>Дата/время</strong> — даты и время</li>
+                            <li><strong>Логические</strong> — ИСТИНА/ЛОЖЬ</li>
+                        </ul>
+                        
+                        <h3>Основные функции</h3>
+                        
+                        <h4>Математические:</h4>
+                        <div class="code-block">
+                            <code>=СУММ(A1:A10)</code>
+                            <span class="code-comment">— сумма диапазона</span>
+                        </div>
+                        <div class="code-block">
+                            <code>=СРЗНАЧ(B1:B5)</code>
+                            <span class="code-comment">— среднее значение</span>
+                        </div>
+                        <div class="code-block">
+                            <code>=МАКС(C1:C20)</code>
+                            <span class="code-comment">— максимальное значение</span>
+                        </div>
+                        
+                        <h4>Логические:</h4>
+                        <div class="code-block">
+                            <code>=ЕСЛИ(A1>0, "Положительное", "Отрицательное")</code>
+                        </div>
+                        
+                        <h4>Текстовые:</h4>
+                        <div class="code-block">
+                            <code>=СЦЕПИТЬ(A1, " ", B1)</code>
+                            <span class="code-comment">— объединение текста</span>
+                        </div>
+                        
+                        <h3>Относительные и абсолютные ссылки</h3>
+                        <ul>
+                            <li><strong>Относительная</strong> — A1 (меняется при копировании)</li>
+                            <li><strong>Абсолютная</strong> — $A$1 (не меняется при копировании)</li>
+                            <li><strong>Смешанная</strong> — $A1 или A$1</li>
+                        </ul>
+                        
+                        <h3>Создание диаграмм</h3>
+                        <p>Основные типы диаграмм:</p>
+                        <ul>
+                            <li>Гистограмма (столбчатая диаграмма)</li>
+                            <li>Круговая диаграмма</li>
+                            <li>Линейчатая диаграмма</li>
+                            <li>График</li>
+                        </ul>
+                        
+                        <div class="theory-links">
+                            <a href="tasks.html#spreadsheets" class="btn small">Перейти к заданиям →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="index.html" class="btn ghost">← На главную</a>
+                <a href="tasks.html" class="btn">Перейти к заданиям →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        Создатель: Скобелина Ирина · 2025–2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

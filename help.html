@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информатика | Чат-помощник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbarInner">
+            <div class="brand">
+                <div class="brandMark">IT</div>
+                <div class="brandText">
+                    <div class="brandTitle">Информатика</div>
+                    <div class="brandSub">для студентов</div>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="theory.html">Теория</a>
+                <a href="tasks.html">Задания</a>
+                <a href="help.html" class="active">Чат-помощник</a>
+                <a href="leisure.html">Досуг</a>
+                <a href="links.html">Ссылки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap main">
+        <section class="content-page">
+            <h1>Чат-помощник</h1>
+            <p class="lead">Задайте вопрос по любой теме курса. Система проанализирует ваш запрос и даст полезную подсказку.</p>
+            
+            <div class="help-container">
+                <div class="help-left">
+                    <div class="chat-window">
+                        <div class="chat-header">
+                            <div class="chat-avatar">🤖</div>
+                            <div>
+                                <div class="chat-title">IT-Помощник</div>
+                                <div class="chat-status">Онлайн · Отвечает на вопросы</div>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="message bot">
+                                <div class="message-content">
+                                    Привет! Я виртуальный помощник по курсу "Информатика". 
+                                    Могу помочь с темами: Базы данных, Программное обеспечение, 
+                                    Текстовые редакторы, Электронные таблицы.
+                                </div>
+                                <div class="message-time">Только что</div>
+                            </div>
+                            
+                            <div class="message bot">
+                                <div class="message-content">
+                                    <strong>Примеры вопросов:</strong><br>
+                                    • Что такое SQL?<br>
+                                    • Как создать таблицу в базе данных?<br>
+                                    • Какие бывают типы ПО?<br>
+                                    • Как выровнять текст по ширине?<br>
+                                    • Как посчитать сумму в Excel?<br>
+                                    • Что такое абсолютная ссылка?
+                                </div>
+                                <div class="message-time">Только что</div>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-input">
+                            <textarea id="userQuestion" placeholder="Введите ваш вопрос здесь..." rows="2"></textarea>
+                            <button id="sendQuestion" class="btn">Отправить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="help-hint">
+                        💡 <strong>Совет:</strong> Задавайте вопросы конкретно и используйте ключевые слова из тем курса.
+                    </div>
+                </div>
+                
+                <div class="help-right">
+                    <div class="quick-questions">
+                        <h3>Быстрые вопросы</h3>
+                        <div class="quick-grid">
+                            <button class="quick-btn" data-question="Что такое SQL?">Что такое SQL?</button>
+                            <button class="quick-btn" data-question="Как создать таблицу?">Как создать таблицу?</button>
+                            <button class="quick-btn" data-question="Типы ПО">Типы ПО</button>
+                            <button class="quick-btn" data-question="Как выровнять текст?">Как выровнять текст?</button>
+                            <button class="quick-btn" data-question="Формула суммы в Excel">Формула суммы в Excel</button>
+                            <button class="quick-btn" data-question="Что такое драйвер?">Что такое драйвер?</button>
+                            <button class="quick-btn" data-question="Команда SELECT">Команда SELECT</button>
+                            <button class="quick-btn" data-question="Горячие клавиши Word">Горячие клавиши Word</button>
+                        </div>
+                    </div>
+                    
+                    <div class="help-topics">
+                        <h3>Темы для вопросов</h3>
+                        <div class="topic-tags">
+                            <span class="topic-tag" data-topic="databases">Базы данных</span>
+                            <span class="topic-tag" data-topic="sql">SQL</span>
+                            <span class="topic-tag" data-topic="software">ПО</span>
+                            <span class="topic-tag" data-topic="os">ОС</span>
+                            <span class="topic-tag" data-topic="word">Word</span>
+                            <span class="topic-tag" data-topic="excel">Excel</span>
+                            <span class="topic-tag" data-topic="formulas">Формулы</span>
+                            <span class="topic-tag" data-topic="formatting">Форматирование</span>
+                        </div>
+                    </div>
+                    
+                    <div class="help-stats">
+                        <h3>Статистика</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-value" id="questionsCount">0</div>
+                                <div class="stat-label">Задано вопросов</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="helpfulAnswers">0</div>
+                                <div class="stat-label">Полезных ответов</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="commonTopic">SQL</div>
+                                <div class="stat-label">Популярная тема</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="tasks.html" class="btn ghost">← Вернуться к заданиям</a>
+                <a href="leisure.html" class="btn">Перейти к кроссворду →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        Создатель: Скобелина Ирины · 2025–2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
